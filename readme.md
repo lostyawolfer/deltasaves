@@ -10,7 +10,7 @@ mainly this is to have easy access to secret bosses on a different branch.
 
 2nd slot = weird route
 
-3rd slot = secret boss / modded save / downloaded save / "saved" special save for a moment that i need for some reason
+3rd slot = aborted weird route
 
 # how worx in other branches
 idk gonna be random
